@@ -22,7 +22,6 @@ bb75b1ee-533c-423f-b2ba-2d956612d92b,callaloos.io,available,,,high,low,9,,,
 6f9eb370-fb6c-45b2-a893-3298cbff0d17,newsweeklies.io,available,,,high,low,12,,,
 b79b3dd8-328c-46a6-9e45-79435fb2f991,carbapenem.io,available,38.99,69.99,high,low,10,namesilo,,
 eaa17cb3-1271-407e-9641-762bb26b08b9,barrette.io,available,28.12,51.8,high,low,8,porkbun,,
-258bd275-565d-478a-803b-08ba3d0247c5,passe.io,resell,,,high,low,5,Dynadot9 LLC,11/01/2020 14:30,11/01/2027 14:30
 8c8604ee-2423-4ebd-b6a5-5e5d944768b1,patternmaking.io,available,,,high,low,13,,,
 6416e66d-c248-48f6-a650-a80dc7b50210,conoid.io,available,38.99,69.99,high,low,6,namesilo,,
 75101a2a-7b9d-4ae5-9352-2c3319852f07,over.io,resell,,,high,low,4,"GoDaddy.com, LLC",28/07/2013 20:02,28/07/2027 20:02
@@ -67,6 +66,7 @@ ea6c49d8-d1d9-4371-8e00-6cdec9f484a6,hardtack.io,available,31.98,51.75,high,low,
 0a10b9ea-6ff2-4800-97be-9e4c2dfb1ac4,jab.io,resell,,,high,low,3,,,
 78885766-ac52-4585-b907-22754d000a60,vile.io,resell,,,high,low,4,"Spaceship, Inc.",13/09/2020 14:30,13/09/2027 14:30
 5676cadc-45e5-46ab-98a9-ee722e80a4d4,lapped.io,available,38.99,69.99,high,low,6,namesilo,,
+1863639a-f5ad-4e0d-a5a9-2446032d3806,analyticity.io,available,31.98,51.75,high,low,11,spaceship,,
 19588058-533a-4016-87b6-5c2fca0bfcd5,aunty.io,resell,,,high,low,5,"GoDaddy.com, LLC",07/03/2026 17:01,07/03/2027 17:01
 2bfbb1af-756c-43b6-82b2-3cf753228830,centrolateral.io,available,,,high,low,13,,,
 8efef50b-8f79-468d-ae1a-cdd2cb6d6115,disgrace.io,available,38.99,69.99,high,low,8,namesilo,,
@@ -187,7 +187,7 @@ ae91cea9-ebfe-4846-acbc-a22e11728a44,wants.io,resell,,,high,low,5,"Spaceship, In
 3ecfff91-21a0-4b2a-84bd-0ddb08445f87,ambrosial.io,available,38.99,69.99,high,low,9,namesilo,,
 4cd9d887-2749-487e-b130-9787f0134414,cornett.io,available,31.98,51.75,high,low,7,spaceship,,
 33dfd8c6-b053-450b-bf3e-6344974a283c,summerful.io,available,29.98,75.98,high,low,9,namecheap,,
-ae8af70b-f438-41ae-a57b-659634281239,idoliser.io,available,31.98,51.75,high,high,8,spaceship,,
+ae8af70b-f438-41ae-a57b-659634281239,idoliser.io,available,20.91,51.8,high,high,8,porkbun,,
 d7ab564e-706a-4099-b2f2-54111ff5ced5,dairyfree.io,available,29.99,69.99,high,low,10,godaddy,,
 a1dcd6d1-92ae-4b0a-b94b-f6700bea3ff1,rung.io,resell,,,high,low,4,"Spaceship, Inc.",26/07/2018 10:20,26/07/2027 10:20
 e90e3685-0e87-46d0-b876-77f1e6b28c4d,outfitter.io,resell,,,high,low,9,,,
@@ -381,7 +381,7 @@ d3861a9c-3d80-44a4-ab9a-118cdd29aac4,baubles.io,available,38.99,69.99,high,high,
 d13bd993-10b2-4321-bf99-4253ebd8a14e,soaping.io,available,23.99,69.99,high,high,7,namesilo,,
 d62bac49-25f6-4755-acb7-26d0c9920237,aliyah.io,resell,,,high,low,6,Dynadot Inc,19/04/2024 15:47,19/04/2027 15:47
 82f7c76c-cd12-4bb8-a5e9-cc5471d0c0fc,snottite.io,available,31.98,51.75,high,high,8,spaceship,,
-8490977e-8fa3-492a-849d-a26446a204af,earpiece.io,available,38,51.75,high,low,8,unstoppable,,
+8490977e-8fa3-492a-849d-a26446a204af,earpiece.io,available,31.98,51.75,high,low,8,spaceship,,
 7b6e6b09-542a-484c-9651-d3753ec84f46,discernibly.io,available,31.98,51.75,high,high,11,spaceship,,
 d2e99c50-0f41-4414-a0af-1dcd58d4e592,dousing.io,available,23.99,69.99,high,high,7,namesilo,,
 f816c861-21db-4e16-801a-ea678cad8bef,rigs.io,resell,,,high,low,4,,,
@@ -450,7 +450,7 @@ cd0305f5-faf2-48b2-90eb-2a0d4802b218,denying.io,available,31.98,51.75,high,low,7
 ce658409-a3e1-49ab-b4d8-1d6afedf051b,convertible.io,resell,,,high,low,11,,,
 ea311e16-9129-4ffd-a16c-06d82996bddc,cataract.io,resell,,,high,low,8,,,
 28b0d739-6fbc-4998-8e7a-c1972643bc96,bruised.io,available,31.98,51.75,high,low,7,spaceship,,
-07d98e9a-2e28-4120-a4a9-1b211a07e947,possessor.io,available,32,50,high,low,9,cloudflare,,
+07d98e9a-2e28-4120-a4a9-1b211a07e947,possessor.io,available,38,50,high,low,9,unstoppable,,
 fdaf3500-d9f4-4b90-93f2-574a1941ad25,descendingly.io,available,,,high,low,12,,,
 b5761e20-8354-4e53-8d98-bf149215d1b2,aluminize.io,available,31.98,51.75,high,high,9,spaceship,,
 d1e2e059-5b76-4a7b-899b-7e7aaf24d987,reaffirming.io,available,,,high,low,11,,,
@@ -525,6 +525,7 @@ fe61664f-45e8-4a9e-92a6-5c173516b89d,butylhydroxytoluene.io,available,,,high,low
 ec50d44c-ff24-4459-9e2a-74b47a4bfbac,flameproof.io,available,38,69.99,high,low,10,unstoppable,,
 11c32b73-0376-4979-b21c-50964a6bf60b,outdated.io,available,38.99,69.99,high,low,8,namesilo,,
 46535c52-44df-47d0-9f02-72da2c03e294,hemline.io,available,38.99,69.99,high,low,7,namesilo,,
+f9fa129b-9d8b-4c40-b8a7-b9d5f5b945fc,mudfish.io,available,31.98,51.75,high,low,7,spaceship,,
 2ca10262-167f-480b-82fb-adb351ccfee2,irresistable.io,available,31.98,51.75,high,low,12,spaceship,,
 571d6605-34d2-457d-9755-2fa77c012013,objectives.io,resell,,,high,low,10,"GoDaddy.com, LLC",11/05/2025 15:15,11/05/2027 15:15
 2fda9ac4-d799-4f5e-9cb4-5636329ae950,purplehearts.io,available,,,high,medium,13,,,
@@ -537,6 +538,7 @@ bd01d11e-a685-4e61-8936-3733f6cf35f9,genders.io,available,38.99,69.99,high,low,7
 f6eef972-7828-48f2-9bb1-8d743f68017a,arced.io,available,28.12,51.8,high,low,5,porkbun,,
 026647d4-d084-451c-b56b-ee13a94346e9,vipers.io,resell,,,high,low,6,,,
 14327d88-b7f0-4d21-b787-2b64a828435d,mouseproof.io,available,31.98,51.75,high,high,10,spaceship,,
+ad7fbedc-cf31-4afb-a42d-2375146f1e98,kielbasa.io,available,31.98,51.75,high,high,8,spaceship,,
 e22e661c-ff2f-4f09-8b34-e55bf8b83c2c,restyling.io,resell,,,high,low,9,,,
 238acd10-1720-4844-9aaf-87c85fd9ffdc,accoys.io,available,,,high,low,6,,,
 ac43bd33-ca16-419b-98fa-59825afc5f29,abibliophobia.io,available,,,high,low,13,,,
@@ -562,7 +564,8 @@ bbc78f36-b465-423a-bf91-916e23aabf04,irf.io,resell,,,high,low,3,,,
 6ff01a45-51f7-46ef-820b-6a8d0cbb5f72,eeg.io,resell,,,high,low,3,GrepApps Technology Inc.,12/10/2025 15:15,12/10/2027 15:15
 24e36197-8f9c-47ef-9f30-e70493921f4f,ecocar.io,resell,,,high,low,6,,,
 27be230d-be1c-4424-b989-e5548904f377,departing.io,available,28.12,51.8,high,low,9,porkbun,,
-63f9f965-7c06-4672-aebc-209ca972348a,represents.io,available,32,50,high,low,10,cloudflare,,
+1f1ad127-8072-4604-80ed-d47d4f942645,approvement.io,available,29.98,75.98,high,low,11,namecheap,,
+63f9f965-7c06-4672-aebc-209ca972348a,represents.io,available,31.98,51.75,high,low,10,spaceship,,
 5c6830b3-7a7a-480f-9d03-fa69cfe353b5,clubgoing.io,available,,,high,low,9,,,
 15e8ae34-a37c-4ba4-8be9-cf2bf1c02fae,cabinetmakers.io,available,23.99,69.99,high,high,13,namesilo,,
 f8edac3d-9ccd-4b5a-a1a7-7c9594a90eea,armored.io,resell,,,high,low,7,"GoDaddy.com, LLC",23/09/2018 10:12,23/09/2027 10:12
@@ -610,7 +613,7 @@ b08b3b75-fd0a-4b03-b865-a9c3cd440713,gabbiness.io,available,,,high,low,9,,,
 b6cbf778-fa43-41f7-a8f7-b6b20b8b9d98,wordmark.io,resell,,,high,low,9,"GoDaddy.com, LLC",08/04/2025 08:14,08/04/2027 08:14
 58dff810-2443-4b5a-94ee-b63816d1d79e,retighten.io,available,38.99,69.99,high,low,9,namesilo,,
 011e7522-7748-4022-969c-7f07e2beaaa8,rereading.io,available,31.98,51.75,high,low,9,spaceship,,
-67d57af5-6e71-47c3-a0a7-a02eb355c9bb,fecund.io,available,31.98,51.75,high,low,6,spaceship,,
+67d57af5-6e71-47c3-a0a7-a02eb355c9bb,fecund.io,available,21.4,53.5,high,low,6,dynadot,,
 00437d16-eeeb-4484-b78f-a0e96fb6147c,cfrp.io,available,31.98,51.75,high,low,4,spaceship,,
 68462398-2f79-4ace-a0fe-27a9e1f81a03,mbs.io,resell,,,high,low,3,,,
 a0979e47-e8e9-4223-9d9f-1d103ae07e12,quatro.io,resell,,,high,low,6,"GoDaddy.com, LLC",14/03/2018 09:32,14/03/2027 09:32
@@ -874,7 +877,7 @@ f1fd894b-3e66-4a77-8c73-7a5468210cd2,blazons.io,available,,,high,low,7,,,
 8ef8ce11-af43-4160-a643-6e34a21fa33e,goalball.io,available,31.98,51.75,high,low,8,spaceship,,
 4e2c1357-38ec-4271-b585-8619c333d55e,braingasm.io,available,28.89,53.5,high,low,9,dynadot,,
 6bddd663-7618-4d56-922a-6b48d4318be5,assumpt.io,available,29.98,75.98,high,low,7,namecheap,,
-3e68c984-246c-4fb7-b982-c19a8a548dd2,fraulein.io,available,38,51.75,high,low,8,unstoppable,,
+3e68c984-246c-4fb7-b982-c19a8a548dd2,fraulein.io,available,20.91,51.8,high,low,8,porkbun,,
 10a73acb-a46e-4858-82b7-4ef0978b0015,nso.io,resell,,,high,low,3,,,
 89078bfd-23a9-44eb-879b-5b6442a3cd35,localities.io,available,38,69.99,high,low,10,unstoppable,,
 0275ea0d-26b7-4198-9a03-91b5c9d9c0e6,precede.io,resell,,,high,low,7,Dynadot Inc,23/06/2020 05:01,23/06/2028 05:01
@@ -882,6 +885,7 @@ f1fd894b-3e66-4a77-8c73-7a5468210cd2,blazons.io,available,,,high,low,7,,,
 41191413-9339-474f-b1b6-6d540d1ecdbb,bralette.io,available,38.99,69.99,high,low,8,namesilo,,
 ede74b00-1124-41f9-876f-2ed5835888af,centimeters.io,available,31.98,51.75,high,low,11,spaceship,,
 767b1994-3e34-4cd0-9929-cddd3de01bbc,dares.io,resell,,,high,low,5,,,
+e3d8c189-e66a-47e6-a89d-8a4ff8ea7f7f,averageness.io,available,23.99,69.99,high,low,11,namesilo,,
 6e0d9b8e-3f67-4d6f-9ed9-073c9d0de1cc,princesse.io,available,38,,high,low,9,unstoppable,,
 07c813af-378d-450f-8a54-db7a1581df8e,technological.io,resell,,,high,low,13,"Spaceship, Inc.",13/08/2019 10:17,13/08/2027 10:17
 67b60342-8aed-41d9-8b9b-b87045e76c05,shojo.io,resell,,,high,low,5,,,
@@ -938,12 +942,12 @@ a41352f8-bc38-4afc-9b3b-574ce73ff962,served.io,resell,,,high,low,6,"GoDaddy.com,
 bba1483a-4f20-41ef-9945-6ccc659e1766,dispersion.io,resell,,,high,low,10,"GoDaddy.com, LLC",15/04/2019 18:31,15/04/2027 18:31
 4f54675b-2e0c-4575-849d-91ccf6e2a7a2,discant.io,available,28.12,51.8,high,low,7,porkbun,,
 b13892f4-1dbf-40e5-a7fc-66a9cab27913,respirator.io,resell,,,high,low,10,,,
+fc02f85d-4211-496e-9381-6c100ef772b6,indulgency.io,available,31.98,51.75,high,low,10,spaceship,,
 002f4224-4674-4c47-b32b-793d6cbcd442,hoping.io,resell,,,high,low,6,Dynadot14 LLC,22/09/2021 14:31,22/09/2027 14:31
 39e124b5-ca17-427a-b28e-f2c3703e9ad6,marvelled.io,resell,,,high,low,9,Dynadot Inc,27/01/2022 17:21,27/01/2027 17:21
 9a84b124-57b7-4bc5-8120-935efdfe929a,phrasing.io,resell,,,high,low,8,,,
 d271b9e9-2c26-40a7-b6c4-0fe6a1ca0296,superiors.io,available,38,,high,low,9,unstoppable,,
 54529c19-730f-4a3e-886e-8625dc9f2e67,evp.io,resell,,,high,low,3,,,
-e9a0c3f3-6de4-4690-872f-97522a4cb78d,mastiff.io,resell,,,high,low,7,"GoDaddy.com, LLC",09/01/2014 21:12,09/01/2027 21:12
 84a5c561-73b4-4c03-883a-217c008c2704,antihunger.io,available,,,high,low,11,,,
 a920e695-519e-474c-b544-9ae63bbe64d6,conserves.io,available,28.12,51.8,high,low,9,porkbun,,
 bd93dc37-018a-4fe1-a449-f2fd7e93d78b,saddleback.io,resell,,,high,low,10,"Sav.com, LLC - 43",23/08/2023 17:00,23/08/2027 17:00
@@ -986,7 +990,7 @@ dcea4658-8020-4f2c-b6b0-8bb0ce58d6d9,underwriting.io,resell,,,high,low,12,"GoDad
 8fcc250e-d4ab-4e97-a9e6-b78174394cf7,dasherize.io,available,38.99,69.99,high,low,9,namesilo,,
 f660b2d3-c1c0-4481-bf39-dec009d6cf66,covet.io,resell,,,high,low,5,,,
 6cef9fab-2f96-437e-93aa-1adbb9b13351,picaridine.io,available,23.99,69.99,high,high,10,namesilo,,
-b9515852-c610-4dfd-ae17-6b2ceed8c961,ntpf.io,available,28.12,51.8,high,high,4,porkbun,,
+b9515852-c610-4dfd-ae17-6b2ceed8c961,ntpf.io,available,38,51.8,high,high,4,unstoppable,,
 d9587dbc-f0c7-4e0f-b43f-189afc728318,ellipsis.io,resell,,,high,low,8,"GoDaddy.com, LLC",20/02/2015 04:06,20/02/2027 04:06
 2f290f41-97bb-433b-bfe7-535622ecd535,indefatigably.io,available,38.99,69.99,high,high,13,namesilo,,
 0044e567-f1db-4731-a6ec-2cfc190fba3c,confeder.io,available,31.98,51.75,high,low,8,spaceship,,
@@ -995,7 +999,3 @@ d9587dbc-f0c7-4e0f-b43f-189afc728318,ellipsis.io,resell,,,high,low,8,"GoDaddy.co
 abc7726f-2bec-4ba3-bb72-fb844b727b8b,snows.io,resell,,,high,low,5,,,
 f0b92ce9-8952-486c-99e5-13c72db0a737,lxvi.io,available,32,50,high,low,4,cloudflare,,
 1060b0e1-b92d-40c7-8806-2226ad8161b4,hydrometry.io,available,29.98,75.98,high,low,10,namecheap,,
-72c4a4aa-0262-4eaa-a2b8-3b661902369d,thundershower.io,available,38.99,69.99,high,high,13,namesilo,,
-9051d66d-587b-4ff1-933b-b3e664c21ee4,mauve.io,resell,,,high,low,5,Dynadot Inc,15/08/2022 16:16,15/08/2027 16:16
-ac031784-9ebb-4aec-ba13-fac105175448,mcu.io,resell,,,high,low,3,,,
-1eef3313-fce7-4a03-bd75-456eab0e512f,nid.io,resell,,,high,low,3,,,

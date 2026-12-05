@@ -1,18 +1,26 @@
-# Available .IO One-Word Domains
+# 47,087 Available One-Word .io Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=top_home).
+47,087 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,027 .io sales in the last 12 months, median $400.
 
-1,000 real .io one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [102,058 names on .io](https://unique.domains/tld/io); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 47,087 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
 
-46,071 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,028 .io sales in the last 12 months, median $400.
+**How many one-word .io domains are still available?**
 
-Live page: [unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=top_tld_page)
+47,087 of the 103,282 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .io domain cost?**
+
+Porkbun is the cheapest first year today at $28.12, and renews at $51.80.
+
+**What do .io domains sell for?**
+
+1,027 .io sales in the last 12 months, median $400.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [io.csv](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv), 1,000 rows
 - [io.json](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/io-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain             | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ------------------ | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| whammo.io          | available | $37.49         | $69.99        | high           | low    | 6      |
-| describable.io     | available | $37.49         | $69.99        | high           | low    | 11     |
-| avel.io            | resell    | —              | —             | high           | low    | 4      |
-| rallye.io          | resell    | —              | —             | high           | medium | 6      |
-| trustful.io        | resell    | —              | —             | high           | low    | 8      |
-| pashes.io          | available | —              | —             | high           | low    | 6      |
-| duvetyne.io        | available | —              | —             | high           | low    | 8      |
-| strategies.io      | resell    | —              | —             | high           | low    | 10     |
-| recount.io         | resell    | —              | —             | high           | low    | 7      |
-| debasement.io      | available | $23.99         | $69.99        | high           | low    | 10     |
-| nonsugar.io        | available | $32            | $50           | high           | high   | 8      |
-| microparsec.io     | available | $38            | —             | high           | low    | 11     |
-| cribs.io           | resell    | —              | —             | high           | low    | 5      |
-| squeezing.io       | available | $38.99         | $69.99        | high           | low    | 9      |
-| fittingly.io       | available | $31.98         | $51.75        | high           | low    | 9      |
-| tapestried.io      | available | $38            | $51.75        | high           | low    | 10     |
-| introspectively.io | available | $38.99         | $69.99        | high           | high   | 15     |
-| mistuning.io       | available | $31.98         | $51.75        | high           | low    | 9      |
-| methylate.io       | available | $32            | $50           | high           | low    | 9      |
-| callaloos.io       | available | —              | —             | high           | low    | 9      |
+| domain           | status    | purchase_price | renewal_price | demand | length |
+| ---------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abibliophobia.io | available | —              | —             | low    | 13     |
+| abm.io           | resell    | —              | —             | medium | 3      |
+| abradant.io      | available | $37.49         | $69.99        | low    | 8      |
+| abrasive.io      | resell    | —              | —             | low    | 8      |
+| abuccinate.io    | available | $38            | —             | low    | 10     |
+| accoys.io        | available | —              | —             | low    | 6      |
+| accrimination.io | available | $38.99         | $69.99        | high   | 13     |
+| acei.io          | available | $37.49         | $69.99        | low    | 4      |
+| acidemia.io      | available | $37.49         | $69.99        | low    | 8      |
+| acinar.io        | available | $32            | $50           | low    | 6      |
+| actinopodid.io   | available | $38            | —             | low    | 11     |
+| addressor.io     | available | $38            | —             | low    | 9      |
+| advisee.io       | available | $31.98         | $51.75        | low    | 7      |
+| aflower.io       | available | $32            | $50           | low    | 7      |
+| aglow.io         | resell    | —              | —             | low    | 5      |
+| agood.io         | available | $32            | $50           | low    | 5      |
+| alco.io          | resell    | —              | —             | low    | 4      |
+| aliyah.io        | resell    | —              | —             | low    | 6      |
+| aluminize.io     | available | $31.98         | $51.75        | high   | 9      |
+| alunite.io       | available | $28.89         | $53.50        | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 33,368 names in the live list today.
+- The files hold 1,000 rows of the 35,918 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 

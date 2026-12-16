@@ -1,14 +1,14 @@
-# 73,157 Available One-Word .io Domains
+# 75,883 Available One-Word .io Domains
 
-73,157 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,031 .io sales in the last 12 months, median $400.
+75,883 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,031 .io sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 73,157 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (10,858 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (67,897 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
+**[See all 75,883 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (11,975 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (70,407 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,825)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
 
 **How many one-word .io domains are still available?**
 
-73,157 of the 132,566 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+75,883 of the 135,660 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .io domain cost?**
 

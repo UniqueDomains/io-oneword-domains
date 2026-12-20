@@ -1,14 +1,14 @@
-# 83,450 Available One-Word .io Domains
+# 86,534 Available One-Word .io Domains
 
-83,450 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,024 .io sales in the last 12 months, median $400.
+86,534 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,026 .io sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 83,450 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (14,190 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (77,832 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
+**[See all 86,534 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
 
 **How many one-word .io domains are still available?**
 
-83,450 of the 143,723 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+86,534 of the 146,924 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .io domain cost?**
 
@@ -16,7 +16,7 @@ Porkbun is the cheapest first year today at $28.12, and renews at $51.80.
 
 **What do .io domains sell for?**
 
-1,024 .io sales in the last 12 months, median $400.
+1,026 .io sales in the last 12 months, median $400.
 
 ## Download
 
@@ -44,6 +44,7 @@ The first 20 names of the file in alphabetical order.
 | ablaut.io        | available | $32            | $50           | low    | 6      |
 | abm.io           | resell    | —              | —             | medium | 3      |
 | aborad.io        | available | $37.49         | $69.99        | low    | 6      |
+| aboveness.io     | available | $28.12         | $51.80        | low    | 9      |
 | abrachia.io      | available | $31.98         | $51.75        | low    | 8      |
 | abradant.io      | available | $37.49         | $69.99        | low    | 8      |
 | abrasive.io      | resell    | —              | —             | low    | 8      |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | afikoman.io      | available | $28.12         | $51.80        | low    | 8      |
 | agateware.io     | available | $29.98         | $75.98        | low    | 9      |
 | agogare.io       | available | $31.98         | $51.75        | low    | 7      |
-| agood.io         | available | $32            | $50           | low    | 5      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 59,782 names in the live list.
+- The files hold 1,000 rows of the 76,725 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 

@@ -1,14 +1,14 @@
-# 109,291 Available One-Word .io Domains
+# 112,926 Available One-Word .io Domains
 
-109,291 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 1,000 .io sales in the last 12 months, median $400.
+112,926 one-word .io names are free to register today. Cheapest first year $28.12 at Porkbun, renewal $51.80 there. 995 .io sales in the last 12 months, median $400.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 109,291 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (23,384 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (102,533 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,268)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
+**[See all 112,926 names at unique.domains/tld/io](https://unique.domains/tld/io?utm_source=github&utm_medium=referral&utm_campaign=repo_io_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/io-oneword-domains/raw/main/io.json) • [.com list (24,638 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/io-oneword-domains/stargazers)
 
 **How many one-word .io domains are still available?**
 
-109,291 of the 171,548 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+112,926 of the 175,475 .io names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .io domain cost?**
 
@@ -16,7 +16,7 @@ Porkbun is the cheapest first year today at $28.12, and renews at $51.80.
 
 **What do .io domains sell for?**
 
-1,000 .io sales in the last 12 months, median $400.
+995 .io sales in the last 12 months, median $400.
 
 ## Download
 
@@ -51,15 +51,15 @@ The first 20 names of the file in alphabetical order.
 | acanthodian.io   | available | $37.49         | $69.99        | low    | 11     |
 | accrimination.io | available | $38.99         | $69.99        | high   | 13     |
 | acidimetre.io    | available | $29.98         | $75.98        | low    | 10     |
+| acneform.io      | available | $31.98         | $51.75        | low    | 8      |
 | acridivore.io    | available | $37.49         | $69.99        | low    | 10     |
 | acrosticke.io    | available | $31.98         | $51.75        | low    | 10     |
+| actfl.io         | available | $31.98         | $51.75        | low    | 5      |
 | addressor.io     | available | $38            | —             | low    | 9      |
 | adelopode.io     | available | $28.89         | $53.50        | low    | 9      |
 | adipohormone.io  | available | $31.98         | $51.75        | low    | 12     |
 | advertency.io    | available | $37.49         | $69.99        | low    | 10     |
 | advisatory.io    | available | $37.49         | $69.99        | low    | 10     |
-| adynamia.io      | available | $32            | $50           | low    | 8      |
-| aeriated.io      | available | $29.98         | $75.98        | low    | 8      |
 
 ## What is in the data
 
